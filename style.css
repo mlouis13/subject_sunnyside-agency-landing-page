@@ -1,0 +1,157 @@
+* {
+	padding: 0px;
+	margin: 0px;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	position: relative;
+}
+header {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	position: fixed;
+	z-index: 1;
+	padding: 16px;
+}
+nav {
+	width: 90%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+main {
+	width: 100%;
+}
+.orange {
+	background: center/cover url("assets/mae-mu-1APtYqzNajA-unsplash.png")
+		no-repeat;
+	height: 80vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 64px;
+}
+h1 {
+	font-weight: 900;
+	font-size: 40px;
+	font-family: "Fraunces", serif;
+	color: white;
+	line-height: 100%;
+	letter-spacing: 6.25px;
+	text-align: center;
+	text-transform: uppercase;
+}
+.flex {
+	display: flex;
+	flex-direction: column;
+}
+.oeuf {
+	width: 100%;
+}
+
+.transform {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 24px;
+	padding: 24px;
+}
+h2 {
+	font-family: "Fraunces", serif;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 32px;
+	line-height: 100%;
+	letter-spacing: -0.23px;
+	text-align: center;
+}
+.we {
+	font-family: "Barlow", sans-serif;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 30px;
+	letter-spacing: -0.13px;
+	text-align: center;
+	color: #808397;
+}
+button {
+	font-family: "Fraunces", serif;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 15px;
+	line-height: 25px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	border: none;
+	background-color: white;
+	padding: 2px 8px;
+	border-bottom: solid 2px #fad400;
+}
+h3 {
+	font-family: "Fraunces", serif;
+	font-weight: 400;
+	font-size: 1rem;
+	line-height: 100%;
+	letter-spacing: 4px;
+	text-align: center;
+	color: #a7aaad;
+}
+.testimonials {
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 36px;
+}
+.fonce {
+	color: #5b636d;
+}
+h4 {
+	font-family: "Fraunces", serif;
+	font-weight: 900;
+	font-size: 18px;
+	line-height: 100%;
+	letter-spacing: -0.13px;
+	text-align: center;
+}
+.soustitre {
+	font-family: "Barlow", sans-serif;
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 25px;
+	letter-spacing: -0.1px;
+	text-align: center;
+}
+.user {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+}
+.px {
+	width: 72px;
+	height: 72px;
+}
+footer {
+	background-color: #90d4c6;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.flex2 {
+	display: flex;
+	gap: 64px;
+}
+.about {
+	font-family: "Barlow", sans-serif;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 25px;
+	letter-spacing: -0.13px;
+	color: #458d7e;
+}
